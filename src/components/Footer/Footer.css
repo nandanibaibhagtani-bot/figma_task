@@ -1,0 +1,106 @@
+.footer {
+  background-color: #f9f9f9;
+  border-top: 1px solid #e0e0e0;
+  padding: 80px 40px 30px;
+  color: #333;
+}
+
+.footer-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 2fr;
+  gap: 50px;
+}
+
+.footer-brand {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #000;
+}
+
+.footer-address {
+  color: #7b7b7b;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+.footer-col h3 {
+  font-size: 16px;
+  font-weight: 500;
+  color: #9f9f9f;
+  margin-bottom: 30px;
+}
+
+.footer-col ul {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.footer-col ul li a {
+  font-size: 15px;
+  font-weight: 500;
+  color: #000;
+  transition: color 0.3s;
+}
+
+.footer-col ul li a:hover {
+  color: #B8860B;
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 10px;
+}
+
+.newsletter-form input {
+  border: none;
+  border-bottom: 1px solid #000;
+  background: transparent;
+  padding: 5px 0;
+  font-size: 14px;
+  outline: none;
+  width: 100%;
+}
+
+.newsletter-form button {
+  background: none;
+  border: none;
+  border-bottom: 1px solid #000;
+  font-weight: 700;
+  font-size: 12px;
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition: color 0.3s;
+}
+
+.newsletter-form button:hover {
+  color: #B8860B;
+}
+
+.footer-bottom {
+  max-width: 1280px;
+  margin: 60px auto 0;
+  padding-top: 25px;
+  border-top: 1px solid #d9d9d9;
+  font-size: 14px;
+  color: #333;
+}
+
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+  .footer {
+    padding: 40px 20px 20px;
+  }
+}
